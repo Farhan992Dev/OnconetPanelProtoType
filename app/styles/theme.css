@@ -1,0 +1,67 @@
+:root {
+  /* Colors */
+  --color-primary: #6366f1;
+  --color-primary-hover: #4f46e5;
+  --color-primary-light: #e0e7ff;
+  --color-secondary: #8b5cf6;
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-danger: #ef4444;
+  --color-info: #3b82f6;
+
+  --color-bg: #0f1117;
+  --color-bg-secondary: #1a1d27;
+  --color-bg-tertiary: #21253a;
+  --color-bg-card: #1e2235;
+  --color-bg-hover: #252a40;
+
+  --color-border: #2d3348;
+  --color-border-light: #3a4060;
+
+  --color-text: #e8eaf6;
+  --color-text-muted: #8892b0;
+  --color-text-subtle: #546080;
+  --color-text-inverse: #0f1117;
+
+  /* Sidebar */
+  --color-sidebar-bg: #13161f;
+  --color-sidebar-active: #6366f1;
+  --color-sidebar-active-bg: rgba(99, 102, 241, 0.15);
+
+  /* Fonts */
+  --family-display: "DM Sans", sans-serif;
+  --family-body: "DM Sans", sans-serif;
+  --family-mono: "JetBrains Mono", monospace;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* Typography */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.5);
+}
