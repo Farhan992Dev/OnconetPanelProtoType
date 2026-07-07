@@ -76,7 +76,7 @@ export default function ForgotPassword() {
                     Sending...
                   </>
                 ) : (
-                  "Send Reset Link"
+                  "Send verification code"
                 )}
               </button>
             </form>
