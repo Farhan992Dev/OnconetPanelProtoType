@@ -70,7 +70,6 @@ export default function Dashboard() {
       <div className={styles.pageHeader}>
         <div>
           <h1 className={styles.pageTitle}>Dashboard</h1>
-          <p className={styles.pageSubtitle}>Welcome back, Alice. Here's what's happening today.</p>
         </div>
         <Link to="/articles" className={styles.primaryBtn}>
           <IconPlus size={16} />
@@ -137,7 +136,11 @@ export default function Dashboard() {
               {quickActions.map((action) => {
                 const Icon = action.icon;
                 return (
-                  <Link key={action.label} to={action.to} className={`${styles.quickCard} ${styles[`quick_${action.color}`]}`}>
+                  <Link
+                    key={action.label}
+                    to={action.to}
+                    className={`${styles.quickCard} ${styles[`quick_${action.color}`]}`}
+                  >
                     <Icon size={24} stroke={1.6} />
                     <span>{action.label}</span>
                   </Link>
@@ -150,7 +153,9 @@ export default function Dashboard() {
           <div className={styles.card}>
             <div className={styles.cardHeader}>
               <h2 className={styles.cardTitle}>Pending Messages</h2>
-              <Link to="/messages" className={styles.seeAll}>See all</Link>
+              <Link to="/messages" className={styles.seeAll}>
+                See all
+              </Link>
             </div>
             <div className={styles.msgList}>
               {unreadMessages.map((msg) => (
@@ -163,9 +168,7 @@ export default function Dashboard() {
                   <span className={styles.unreadDot} />
                 </Link>
               ))}
-              {unreadMessages.length === 0 && (
-                <p className={styles.emptyMsg}>No pending messages</p>
-              )}
+              {unreadMessages.length === 0 && <p className={styles.emptyMsg}>No pending messages</p>}
             </div>
           </div>
         </div>
